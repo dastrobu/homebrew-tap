@@ -5,21 +5,21 @@
 class PdfBlick < Formula
   desc "MCP server for fast, secure PDF inspection and page rendering"
   homepage "https://github.com/dastrobu/pdf-blick"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.1.0/pdf-blick_0.1.0_darwin_amd64.tar.gz"
-      sha256 "2a122fe2f115b8a4bb10c257eb9f79a1402d27b8e1be8f4cfbdfa578b8cd75b8"
+      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.2.0/pdf-blick_0.2.0_darwin_amd64.tar.gz"
+      sha256 "285597191df26d7eced753cfd5f8c1e7487f5e35b52edda6d95abf853ec8b9f9"
 
       define_method(:install) do
         bin.install "pdf-blick"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.1.0/pdf-blick_0.1.0_darwin_arm64.tar.gz"
-      sha256 "0f8b0561ff565942e026ca0f5515b317e7a3c5ffaa964d62eed99e621b66b9e5"
+      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.2.0/pdf-blick_0.2.0_darwin_arm64.tar.gz"
+      sha256 "1182ff9300a131107af7aedc089def36cdc6310102d1c5dfa7f37fa1f797596e"
 
       define_method(:install) do
         bin.install "pdf-blick"
@@ -29,15 +29,15 @@ class PdfBlick < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.1.0/pdf-blick_0.1.0_linux_amd64.tar.gz"
-      sha256 "99027cbff9ff5cee91f8cb2627b4f610add84e38b791235ff1a6067fae13a77d"
+      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.2.0/pdf-blick_0.2.0_linux_amd64.tar.gz"
+      sha256 "adb13f764fe3d25b085ff0d1fab66efdee28d7b066718c50e5e1dbe7107ddc5d"
       define_method(:install) do
         bin.install "pdf-blick"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.1.0/pdf-blick_0.1.0_linux_arm64.tar.gz"
-      sha256 "8bb4224b8adc5e2d6287da0b86627aa2c70626d5d632b10ccdbc57aef61b9871"
+      url "https://github.com/dastrobu/pdf-blick/releases/download/v0.2.0/pdf-blick_0.2.0_linux_arm64.tar.gz"
+      sha256 "ffaa000d4f74ebea6e375ea90a31f14f03c4b33c0eb9464400278440227f84d3"
       define_method(:install) do
         bin.install "pdf-blick"
       end
