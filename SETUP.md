@@ -59,7 +59,7 @@ Go to: https://github.com/settings/tokens/new
 Go to: https://github.com/dastrobu/apple-mail-mcp/settings/secrets/actions
 
 1. Click **"New repository secret"**
-2. Name: `HOMEBREW_TAP_GITHUB_TOKEN`
+2. Name: `HOMEBREW_TAP_TOKEN`
 3. Value: (paste your token)
 4. Click **"Add secret"**
 
@@ -72,7 +72,7 @@ brews:
   - repository:
       owner: dastrobu
       name: homebrew-tap
-      token: "{{ .Env.HOMEBREW_TAP_GITHUB_TOKEN }}"
+      token: "{{ .Env.HOMEBREW_TAP_TOKEN }}"
     
     directory: Formula
     
@@ -154,7 +154,7 @@ To test the tap setup before a real release:
 
 **Check:**
 1. GitHub Actions completed successfully
-2. Token `HOMEBREW_TAP_GITHUB_TOKEN` is set correctly
+2. Token `HOMEBREW_TAP_TOKEN` is set correctly
 3. Token has `repo` scope
 4. Formula file exists: https://github.com/dastrobu/homebrew-tap/blob/main/Formula/apple-mail-mcp.rb
 
@@ -210,7 +210,7 @@ Only needed if you want to change:
 1. ✅ Tap repository created
 2. ✅ Basic structure set up
 3. ⏳ Create GitHub token (if not done)
-4. ⏳ Add `HOMEBREW_TAP_GITHUB_TOKEN` secret
+4. ⏳ Add `HOMEBREW_TAP_TOKEN` secret
 5. ⏳ Create first release to test
 
 See `apple-mail-mcp/RELEASE.md` for release instructions.
