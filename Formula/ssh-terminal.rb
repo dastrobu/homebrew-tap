@@ -1,25 +1,25 @@
 class SshTerminal < Formula
   desc "MCP server that runs shell commands on a remote host over SSH"
   homepage "https://github.com/dastrobu/ssh-terminal"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.0/ssh-terminal-aarch64-apple-darwin.tar.xz"
-      sha256 "e8832d1fafa9cd4aeabd9a8b4688c48c9c865c18200ea87e2a12d2ab59a92d28"
+      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.1/ssh-terminal-aarch64-apple-darwin.tar.xz"
+      sha256 "e9e40b12bc33adc7275cd80251e33355b0e3a99bf8ce069180716e7197eb6bb9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.0/ssh-terminal-x86_64-apple-darwin.tar.xz"
-      sha256 "fd3679fbd38826c0c037bbf78cb8b4856e22b6d4fe5d8772bf58230196610381"
+      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.1/ssh-terminal-x86_64-apple-darwin.tar.xz"
+      sha256 "b6dc74dc2f23ab088f9695c631966c4ce761ed075d98e062d33091f55f35c655"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.0/ssh-terminal-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "fdef0dcd4ce09d6bda6f75693ac18b2364cce57cfd7e0e57fe8e2a4041ab0d5e"
+      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.1/ssh-terminal-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1157f809656475e0e79da86cf5201730756332352d5e5ac26a76e0763877f877"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.0/ssh-terminal-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "32e857279a82c22033c84f9c97dfc16381c50066f0ee6b46ec2b15da23228937"
+      url "https://github.com/dastrobu/ssh-terminal/releases/download/v0.1.1/ssh-terminal-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8713981b442c8ab58acc59393c469723cfafbd6a1b3814386e3740054203fb4c"
     end
   end
   license "MIT"
